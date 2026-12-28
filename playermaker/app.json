@@ -1,0 +1,1 @@
+{"expo":{"name":"PlayerMaker","slug":"playermaker","version":"0.1.0","scheme":"playermaker","orientation":"portrait","userInterfaceStyle":"dark","android":{"package":"com.playermaker.app"},"plugins":["expo-router","expo-font"]}}
